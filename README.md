@@ -116,3 +116,4 @@ Open the settings panel (gear icon) and paste:
 - **Worksheet Name** — the tab name at the bottom of the sheet (e.g., `Sheet1`, or `Form Responses 1` for a Google Form)
 
 Click **Save & Initialize**. Scouting data is loaded once on startup and whenever you save settings. Click any team number to see their scouting notes in the team detail modal.
+
